@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/ThemeProvider";
 import NavbarStyleMinimal from '@/components/navbar/NavbarStyleMinimal';
@@ -10,7 +10,7 @@ import TeamCardTwo from '@/components/sections/team/TeamCardTwo';
 import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
 import ContactCenterForm from '@/components/sections/contact/ContactCenterForm';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
-import { Award, Target, GraduationCap, Building2, Building, Users, BookOpen, CreditCard, Star } from "lucide-react";
+import { Award, Target, GraduationCap, Building2, Building, Users, BookOpen, CreditCard, Star, Linkedin } from "lucide-react";
 
 export default function Home() {
   return (
@@ -42,7 +42,7 @@ export default function Home() {
             },
             {
               text: "Explore Programs",
-              href: "feature"
+              href: "programs"
             }
           ]}
           imageSrc="https://images.pexels.com/photos/7972342/pexels-photo-7972342.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
@@ -190,7 +190,7 @@ export default function Home() {
               imageAlt: "Dr. Rajesh Kumar",
               socialLinks: [
                 {
-                  icon: "Linkedin",
+                  icon: Linkedin,
                   url: "https://linkedin.com"
                 }
               ]
@@ -204,7 +204,7 @@ export default function Home() {
               imageAlt: "Prof. Priya Sharma",
               socialLinks: [
                 {
-                  icon: "Linkedin",
+                  icon: Linkedin,
                   url: "https://linkedin.com"
                 }
               ]
@@ -218,7 +218,7 @@ export default function Home() {
               imageAlt: "Dr. Amit Singh",
               socialLinks: [
                 {
-                  icon: "Linkedin",
+                  icon: Linkedin,
                   url: "https://linkedin.com"
                 }
               ]
@@ -232,7 +232,7 @@ export default function Home() {
               imageAlt: "Prof. Sunita Gupta",
               socialLinks: [
                 {
-                  icon: "Linkedin",
+                  icon: Linkedin,
                   url: "https://linkedin.com"
                 }
               ]
